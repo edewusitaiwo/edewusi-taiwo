@@ -1,13 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import {
-  FiCheckCircle,
-  FiGithub,
-  FiLinkedin,
-  FiLock,
-  FiMail,
-  FiSend,
-} from "react-icons/fi";
+import { FiCheckCircle, FiLock, FiSend } from "react-icons/fi";
 import Button from "./Button";
 
 const INITIAL_FORM = {
@@ -18,9 +11,8 @@ const INITIAL_FORM = {
 };
 
 export default function ContactFormCard({
-  email = "hello@example.com",
-  githubUrl = "https://github.com/your-username",
-  linkedinUrl = "https://linkedin.com/in/your-username",
+  email = "edewusitaiwo@gmail.com",
+  githubUrl = "https://github.com/edewusitaiwo",
   maxMessageLength = 500,
   onSubmit,
   className = "",

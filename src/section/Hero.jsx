@@ -1,9 +1,4 @@
-import {
-  FiArrowRight,
-  FiGithub,
-  FiLinkedin,
-  FiMessageSquare,
-} from "react-icons/fi";
+import { FiArrowRight, FiGithub, FiMessageSquare } from "react-icons/fi";
 import Button from "../components/Button";
 import StatusBadge from "../components/StatusBadge";
 import StatsBar from "../components/StatusBar";
@@ -80,7 +75,7 @@ export default function Hero() {
 
               <div className="flex items-center gap-2.5 pl-1">
                 <a
-                  href="https://github.com"
+                  href="https://github.com/edewusitaiwo"
                   target="_blank"
                   rel="noreferrer"
                   aria-label="GitHub"
@@ -88,20 +83,11 @@ export default function Hero() {
                 >
                   <FiGithub className="h-4 w-4" aria-hidden="true" />
                 </a>
-                {/* <a
-                  href="https://linkedin.com"
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="LinkedIn"
-                  className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-border bg-surface text-secondary transition-colors hover:border-primary/60 hover:bg-surface-light hover:text-white"
-                >
-                  <FiLinkedin className="h-4 w-4" aria-hidden="true" />
-                </a> */}
               </div>
             </div>
 
-            {/* Bottom Stats */}
-            <StatsBar stats={HERO_STATS} className="mt-9 w-full max-w-xl" />
+            {/* Bottom Stats
+            <StatsBar stats={HERO_STATS} className="mt-9 w-full max-w-xl" /> */}
           </div>
 
           {/* Right Column */}

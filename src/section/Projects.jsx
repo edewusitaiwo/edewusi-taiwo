@@ -7,38 +7,6 @@ import ProjectModal from "../components/ProjectModal";
 
 const DEFAULT_PROJECTS = [
   {
-    id: "ecommerce-platform",
-    number: "01",
-    category: "FULL-STACK · MICROSERVICES",
-    year: "2025",
-    subtitle: "MICROSERVICES COMMERCE PLATFORM",
-    title: "Ecommerce Platform",
-    description:
-      "A scalable ecommerce platform built using microservices architecture, designed to support independent services and efficient communication between different parts of the application.",
-    imageSrc: "",
-    stack: [
-      "React",
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "Mongoose",
-      "RabbitMQ",
-      "Stripe",
-      "JWT Auth",
-    ],
-    liveUrl: "",
-    githubUrl: "",
-    caseStudy: {
-      overview:
-        "Designed around isolated domain services for catalog, cart, orders, and payments so each service can scale and deploy independently without tight database coupling.",
-      highlights: [
-        "Asynchronous event-driven order and inventory updates using RabbitMQ queues.",
-        "API Gateway routing with centralized JWT authentication and rate limiting.",
-        "Stripe webhook handling for idempotent payment confirmation and order fulfillment.",
-      ],
-    },
-  },
-  {
     id: "reslot",
     number: "02",
     category: "SAAS · AUTOMATION",
@@ -67,34 +35,11 @@ const DEFAULT_PROJECTS = [
       ],
     },
   },
-  {
-    id: "taskora",
-    number: "03",
-    category: "FRONTEND · MARKETPLACE",
-    year: "2024",
-    subtitle: "LOCAL SERVICE MARKETPLACE",
-    title: "Taskora",
-    description:
-      "A local service marketplace designed to connect customers with service providers.",
-    imageSrc: "",
-    stack: ["Next.js", "Tailwind CSS"],
-    liveUrl: "",
-    githubUrl: "",
-    caseStudy: {
-      overview:
-        "A fast, responsive marketplace interface focused on intuitive service discovery, transparent provider profiles, and frictionless booking flows.",
-      highlights: [
-        "Category and location-based service browsing with instant filter states.",
-        "Structured provider cards highlighting availability, service scope, and reviews.",
-        "Mobile-first responsive layout engineered with Next.js and Tailwind CSS.",
-      ],
-    },
-  },
 ];
 
 export default function Projects({
   projects = DEFAULT_PROJECTS,
-  githubProfileUrl = "https://github.com",
+  githubProfileUrl = "https://github.com/edewusitaiwo",
 }) {
   const [selectedProject, setSelectedProject] = useState(null);
 

@@ -31,9 +31,9 @@ export default function SkillCategoryCard({
               <h3 className="font-heading text-lg font-bold text-white sm:text-xl">
                 {title}
               </h3>
-              <p className="mt-0.5 font-sans text-[11px] font-medium tracking-[0.2em] text-muted uppercase">
+              {/* <p className="mt-0.5 font-sans text-[11px] font-medium tracking-[0.2em] text-muted uppercase">
                 {computedCount}
-              </p>
+              </p> */}
             </div>
           </div>
 

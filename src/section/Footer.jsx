@@ -20,14 +20,12 @@ const DEFAULT_NAV_LINKS = [
 ];
 
 export default function Footer({
-  monogram = "AM",
-  name = "Alex Morgan",
+  name = "Edewusi Taiwo",
   bio = "Full-stack developer building scalable web applications from database schema and service architecture to the interface people actually use.",
-  email = "hello@example.com",
+  email = "edewusitaiwo@gmail.com",
   location = "Remote · Worldwide",
   availability = "Available for new projects",
-  githubUrl = "https://github.com/your-username",
-  linkedinUrl = "https://linkedin.com/in/your-username",
+  githubUrl = "https://github.com/edewusitaiwo",
   navLinks = DEFAULT_NAV_LINKS,
   techNote = "BUILT WITH REACT · VITE · TAILWIND CSS",
 }) {
@@ -41,13 +39,7 @@ export default function Footer({
       external: true,
       icon: <FiGithub className="h-4 w-4" aria-hidden="true" />,
     },
-    {
-      id: "linkedin",
-      label: "LinkedIn",
-      href: linkedinUrl,
-      external: true,
-      icon: <FiLinkedin className="h-4 w-4" aria-hidden="true" />,
-    },
+
     {
       id: "email",
       label: "Email",
@@ -65,9 +57,6 @@ export default function Footer({
           {/* Column 1: Brand & Bio */}
           <div className="md:col-span-5">
             <a href="#home" className="group inline-flex items-center gap-3.5">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-border bg-surface font-heading text-sm font-bold tracking-wider text-primary transition-colors group-hover:border-primary/60 group-hover:bg-surface-light">
-                {monogram}
-              </div>
               <span className="font-heading text-base font-bold text-white">
                 {name}
               </span>
@@ -94,55 +83,6 @@ export default function Footer({
                 </li>
               ))}
             </ul>
-          </FooterColumn>
-
-          {/* Column 3: Get In Touch */}
-          <FooterColumn title="GET IN TOUCH" className="md:col-span-4">
-            <ul className="space-y-3.5 font-sans text-sm text-secondary">
-              <li>
-                <a
-                  href={`mailto:${email}`}
-                  className="inline-flex items-center gap-2.5 transition-colors hover:text-white"
-                >
-                  <FiMail
-                    className="h-4 w-4 shrink-0 text-primary"
-                    aria-hidden="true"
-                  />
-                  <span>{email}</span>
-                </a>
-              </li>
-              <li className="flex items-center gap-2.5">
-                <FiMapPin
-                  className="h-4 w-4 shrink-0 text-primary"
-                  aria-hidden="true"
-                />
-                <span>{location}</span>
-              </li>
-              <li className="flex items-center gap-2.5">
-                <FiRadio
-                  className="h-4 w-4 shrink-0 text-primary"
-                  aria-hidden="true"
-                />
-                <span>{availability}</span>
-              </li>
-            </ul>
-
-            <div className="mt-6">
-              <Button
-                href="#contact"
-                variant="secondary"
-                size="md"
-                shape="pill"
-                icon={
-                  <FiArrowRight
-                    className="h-4 w-4 text-primary"
-                    aria-hidden="true"
-                  />
-                }
-              >
-                Start a conversation
-              </Button>
-            </div>
           </FooterColumn>
         </div>
 

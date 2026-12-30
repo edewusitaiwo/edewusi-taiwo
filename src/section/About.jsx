@@ -60,7 +60,7 @@ export default function About({ cvHref = "" }) {
               </p>
             </motion.div>
 
-            <CvDownloadBar href={cvHref} className="mt-9" />
+            {/* <CvDownloadBar href={cvHref} className="mt-9" /> */}
           </div>
 
           {/* Right Profile Card Column */}

@@ -1,15 +1,13 @@
 import { motion } from "framer-motion";
-import { FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
+import { FiGithub, FiMail } from "react-icons/fi";
 import SectionHeading from "../components/SectionHeading";
 import ContactLinkCard from "../components/ContactLinkCard";
 import ContactFormCard from "../components/ContactFormCard";
 
 export default function Contact({
-  email = "hello@example.com",
-  githubUrl = "https://github.com/your-username",
+  email = "edewusitaiwo@gmail.com",
+  githubUrl = "https://github.com/edewusitaiwo",
   githubHandle = "github.com/your-username",
-  linkedinUrl = "https://linkedin.com/in/your-username",
-  linkedinHandle = "linkedin.com/in/your-username",
   onFormSubmit,
 }) {
   const contactCards = [
@@ -28,14 +26,6 @@ export default function Contact({
       href: githubUrl,
       external: true,
       icon: <FiGithub className="h-4 w-4" aria-hidden="true" />,
-    },
-    {
-      id: "linkedin",
-      label: "LINKEDIN",
-      value: linkedinHandle,
-      href: linkedinUrl,
-      external: true,
-      icon: <FiLinkedin className="h-4 w-4" aria-hidden="true" />,
     },
   ];
 

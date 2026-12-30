@@ -63,14 +63,14 @@ export default function ProfileShowcaseCard({
           className="pointer-events-none absolute inset-0 bg-gradient-to-t from-surface via-surface/30 to-transparent"
         />
 
-        {badgeText && (
+        {/* {badgeText && (
           <div className="absolute bottom-4 left-5 inline-flex items-center gap-2 rounded-full border border-border bg-background/90 px-3.5 py-1.5 backdrop-blur-sm">
             <span className="h-1.5 w-1.5 rounded-full bg-primary shadow-[0_0_8px_var(--color-primary)]" />
             <span className="font-sans text-[11px] font-medium tracking-[0.18em] text-secondary uppercase">
               {badgeText}
             </span>
           </div>
-        )}
+        )} */}
       </div>
 
       {/* Metadata Rows */}

@@ -4,12 +4,40 @@ import SectionHeading from "../components/SectionHeading";
 import ContactLinkCard from "../components/ContactLinkCard";
 import ContactFormCard from "../components/ContactFormCard";
 
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/maejkono";
+
 export default function Contact({
   email = "edewusitaiwo@gmail.com",
   githubUrl = "https://github.com/edewusitaiwo",
-  githubHandle = "github.com/your-username",
+  githubHandle = "github.com/edewusitaiwo",
   onFormSubmit,
 }) {
+  const handleFormSubmit = async (formData) => {
+    if (onFormSubmit) {
+      return onFormSubmit(formData);
+    }
+
+    const response = await fetch(FORMSPREE_ENDPOINT, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json",
+      },
+      body: JSON.stringify({
+        name: formData.name,
+        email: formData.email,
+        subject: formData.subject || "New portfolio contact message",
+        message: formData.message,
+      }),
+    });
+
+    if (!response.ok) {
+      throw new Error("Failed to send message");
+    }
+
+    return response.json();
+  };
+
   const contactCards = [
     {
       id: "email",
@@ -76,7 +104,7 @@ export default function Contact({
             <ContactFormCard
               email={email}
               githubUrl={githubUrl}
-              onSubmit={onFormSubmit}
+              onSubmit={handleFormSubmit}
             />
           </div>
         </div>

@@ -76,7 +76,6 @@ export default function Contact({
             <ContactFormCard
               email={email}
               githubUrl={githubUrl}
-              linkedinUrl={linkedinUrl}
               onSubmit={onFormSubmit}
             />
           </div>

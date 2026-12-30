@@ -76,11 +76,11 @@ export default function Footer({
         </div>
 
         {/* Bottom Copyright Bar */}
-        <div className="mt-14 flex flex-col justify-between gap-4 border-t border-border/60 pt-8 sm:flex-row sm:items-center">
+        {/* <div className="mt-14 flex flex-col justify-between gap-4 border-t border-border/60 pt-8 sm:flex-row sm:items-center">
           <p className="font-sans text-xs text-muted">
             &copy; {year} {name}. All rights reserved.
           </p>
-        </div>
+        </div> */}
       </div>
     </footer>
   );
